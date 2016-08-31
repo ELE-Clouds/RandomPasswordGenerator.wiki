@@ -1,6 +1,3 @@
-随机密码生成器（Random Password Generator）
-
-
 
 功能简介
 
